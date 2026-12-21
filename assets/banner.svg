@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+<title id="t">awesome-robot-safety</title><desc id="d">awesome-robot-safety: Open tools for making robots provably or measurably safe. Actions from a plan graph flow into a shield of rules; safe ones pass and an unsafe one is blocked.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#111a33"/><stop offset="1" stop-color="#1a1530"/></linearGradient>
+<radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb547" stop-opacity="0.9"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowT" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7fe0d0" stop-opacity="0.9"/><stop offset="1" stop-color="#7fe0d0" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2a3a66" stroke-width="0.6" opacity="0.5"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.5" stop-color="#000"/><stop offset="0.66" stop-color="#fff"/></linearGradient>
+<mask id="floormask"><rect width="1280" height="360" fill="url(#fade)"/></mask>
+<linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#121b36"/><stop offset="1" stop-color="#1a1530"/></linearGradient>
+<linearGradient id="lgam" x1="0" x2="0" y1="70" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd590"/><stop offset="1" stop-color="#ff9a2a"/></linearGradient>
+<linearGradient id="lgtl" x1="0" x2="0" y1="96" y2="412" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a8f0e4"/><stop offset="1" stop-color="#5cc9b8"/></linearGradient>
+<style>
+.title{font:700 52px "Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#f4efe6;letter-spacing:-1px}
+.kick{font:600 28px "Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#9a93b5;letter-spacing:-0.5px}
+.sub{font:500 21px "Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#c9c3d9}
+.def{font:italic 400 17px Georgia,"Times New Roman",serif;fill:#9a93b5}
+.tag{font:600 13px "JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;fill:#7fe0d0;letter-spacing:2px}
+.mark{font:700 13px "JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;fill:#f4efe6;letter-spacing:3px}
+.shelf{fill:#1d2a4f;stroke:#3b4f85;stroke-width:1}
+.station{fill:#2b2146;stroke:#b48ead;stroke-width:1.2}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:.95}}
+@keyframes blink{0%,100%{opacity:.15}50%{opacity:.85}}
+@keyframes sway{0%,100%{transform:rotate(var(--a0))}50%{transform:rotate(var(--a1))}}
+.pulse{animation:pulse 3s ease-in-out infinite}
+.blink{animation:blink 2.6s ease-in-out infinite}
+.sway{animation:sway 7s ease-in-out infinite;transform-origin:0 0}
+.s{display:none}
+@media (prefers-reduced-motion: reduce){.m{display:none}.s{display:inline}*{animation:none!important}}
+</style>
+</defs>
+<rect width="1280" height="360" fill="url(#bg)"/>
+<g fill="none" stroke="#b48ead" stroke-width="0.8"><polyline points="0,300.0 20,308.4 40,315.5 60,320.4 80,322.5 100,321.9 120,319.1 140,315.2 160,311.0 180,307.8 200,306.0 220,305.9 240,307.0 260,308.6 280,309.7 300,309.5 320,307.2 340,302.7 360,296.3 380,289.0 400,281.8 420,276.0 440,272.6 460,272.3 480,274.9 500,280.1 520,286.8 540,293.9 560,300.1 580,304.6 600,307.0 620,307.5 640,306.6 660,305.2 680,304.3" opacity="0.050"/>
+<polyline points="0,282.8 20,280.1 40,275.1 60,269.1 80,263.0 100,258.1 120,254.9 140,253.7 160,253.9 180,255.0 200,255.9 220,255.8 240,254.0 260,250.3 280,245.2 300,239.5 320,234.3 340,230.7 360,229.6 380,231.6 400,236.4 420,243.4 440,251.5 460,259.5 480,266.3 500,270.8 520,272.8 540,272.5 560,270.5 580,267.8 600,265.4 620,264.1 640,264.4 660,266.1 680,268.7" opacity="0.074"/>
+<polyline points="0,210.5 20,204.7 40,201.1 60,199.8 80,200.4 100,202.1 120,204.0 140,205.0 160,204.6 180,202.6 200,199.4 220,195.7 240,192.6 260,191.1 280,192.0 300,195.7 320,201.8 340,209.7 360,218.2 380,226.0 400,232.0 420,235.4 440,235.9 460,233.8 480,229.9 500,225.2 520,220.9 540,217.7 560,216.3 580,216.4 600,217.5 620,218.8 640,219.4 660,218.3 680,215.1" opacity="0.098"/>
+<polyline points="0,149.5 20,152.9 40,156.5 60,159.3 80,160.8 100,160.7 120,159.3 140,157.4 160,155.8 180,155.7 200,157.7 220,162.0 240,168.3 260,175.9 280,183.6 300,190.1 320,194.3 340,195.7 360,194.0 380,189.6 400,183.6 420,176.9 440,170.9 460,166.4 480,163.8 500,163.2 520,163.9 540,165.1 560,165.9 580,165.3 600,163.0 620,159.1 640,154.1 660,148.9 680,144.8" opacity="0.122"/>
+<polyline points="0,122.5 20,123.8 40,123.5 60,122.5 80,121.5 100,121.6 120,123.5 140,127.3 160,132.6 180,138.8 200,144.7 220,149.2 240,151.2 260,150.2 280,146.2 300,139.8 320,132.1 340,124.1 360,117.3 380,112.3 400,109.8 420,109.6 440,111.1 460,113.3 480,115.3 500,116.3 520,115.7 540,113.6 560,110.5 580,107.4 600,105.3 620,105.2 640,107.5 660,112.5 680,119.6" opacity="0.146"/></g>
+<rect width="1280" height="360" fill="url(#grid)" mask="url(#floormask)"/>
+<g transform="translate(64,29) scale(0.08594)">
+<rect width="512" height="512" rx="112" fill="url(#lgbg)"/>
+<circle cx="98" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="388" r="6" fill="#3b4f85" opacity="0.8"/>
+<path d="M342 120 V334 A54 54 0 0 1 288 388 H224 A54 54 0 0 1 170 334 V298 A54 54 0 0 1 224 244 H342" fill="none" stroke="url(#lgtl)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="110" r="40" fill="#0b1020"/>
+<circle cx="342" cy="110" r="31" fill="url(#lgam)"/>
+</g>
+<text class="mark" x="120" y="56">DARG LABS</text>
+<circle cx="240" cy="51" r="3" fill="#3b4f85"/><circle cx="254" cy="51" r="3" fill="#3b4f85"/><circle cx="268" cy="51" r="4.5" fill="#ffb547"/><circle cx="282" cy="51" r="3" fill="#3b4f85"/><circle cx="296" cy="51" r="3" fill="#3b4f85"/><circle cx="310" cy="51" r="3" fill="#3b4f85"/><circle cx="324" cy="51" r="3" fill="#3b4f85"/>
+<text class="tag" x="64" y="122">AWESOME LIST · SAFE RL · VERIFICATION · RUNTIME ASSURANCE</text>
+<text class="kick" x="62" y="166">awesome-</text>
+<text class="title" x="60" y="220">robot-safety</text>
+<text class="sub" x="64" y="262">Open tools for making robots provably or measurably safe</text>
+<text class="def" x="64" y="308">One of seven open lists in the Darg Labs physical-AI corpus.</text>
+<path d="M1100,44 C1180.5,66.4 1215.0,60.8 1215.0,60.8 L1215.0,170.0 C1215.0,254.0 1146.0,301.6 1100,324 C1054.0,301.6 985.0,254.0 985.0,170.0 L985.0,60.8 C985.0,60.8 1019.5,66.4 1100,44 Z" transform="translate(0,-14)" fill="none" stroke="#7fe0d0" stroke-width="1" opacity="0.18"/>
+<path d="M1100,44 C1166.5,64.0 1195.0,59.0 1195.0,59.0 L1195.0,156.5 C1195.0,231.5 1138.0,274.0 1100,294 C1062.0,274.0 1005.0,231.5 1005.0,156.5 L1005.0,59.0 C1005.0,59.0 1033.5,64.0 1100,44 Z" fill="#7fe0d0" fill-opacity="0.05" stroke="#7fe0d0" stroke-width="2"/>
+<path d="M1100,44 C1166.5,64.0 1195.0,59.0 1195.0,59.0 L1195.0,156.5 C1195.0,231.5 1138.0,274.0 1100,294 C1062.0,274.0 1005.0,231.5 1005.0,156.5 L1005.0,59.0 C1005.0,59.0 1033.5,64.0 1100,44 Z" fill="none" stroke="#7fe0d0" stroke-width="7" opacity="0.18" class="pulse"/>
+<text x="1100" y="104" text-anchor="middle" class="tag" style="font-size:11px;letter-spacing:0.5px;fill:#9a93b5">:- enter(R,depot).</text>
+<text x="1100" y="156" text-anchor="middle" class="tag" style="font-size:11px;letter-spacing:0.5px;fill:#9a93b5">:- speed(R,S), S>2.</text>
+<text x="1100" y="210" text-anchor="middle" class="tag" style="font-size:11px;letter-spacing:0.5px;fill:#9a93b5">:- near(R,human).</text>
+<path d="M1084,250 l10,10 l22,-24" fill="none" stroke="#7fe0d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<line x1="840" y1="90" x2="920" y2="130" stroke="#3b4f85" stroke-width="1"/>
+<line x1="840" y1="180" x2="920" y2="130" stroke="#3b4f85" stroke-width="1"/>
+<line x1="840" y1="180" x2="920" y2="230" stroke="#3b4f85" stroke-width="1"/>
+<line x1="840" y1="270" x2="920" y2="230" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="840" cy="90" r="6" fill="#1d2a4f" stroke="#b48ead" stroke-width="1.2"/>
+<circle cx="840" cy="180" r="6" fill="#1d2a4f" stroke="#b48ead" stroke-width="1.2"/>
+<circle cx="840" cy="270" r="6" fill="#1d2a4f" stroke="#b48ead" stroke-width="1.2"/>
+<circle cx="920" cy="130" r="6" fill="#1d2a4f" stroke="#b48ead" stroke-width="1.2"/>
+<circle cx="920" cy="230" r="6" fill="#1d2a4f" stroke="#b48ead" stroke-width="1.2"/>
+<path d="M920,130 L1005.0,130 L1225.0,130" fill="none" stroke="#7fe0d0" stroke-width="1" stroke-dasharray="2 6" opacity="0.3"/>
+<g class="m"><circle r="12" fill="url(#glowT)" opacity="0.5"/><rect x="-5.0" y="-5.0" width="10" height="10" rx="2.5" fill="#7fe0d0"/><animateMotion dur="6.0s" repeatCount="indefinite" begin="-0.00s" path="M920,130 L1005.0,130 L1225.0,130" keyPoints="0;1;1" keyTimes="0;0.85;1" calcMode="linear"/></g>
+<path d="M920,230 L1005.0,230 L1225.0,230" fill="none" stroke="#7fe0d0" stroke-width="1" stroke-dasharray="2 6" opacity="0.3"/>
+<g class="m"><circle r="12" fill="url(#glowT)" opacity="0.5"/><rect x="-5.0" y="-5.0" width="10" height="10" rx="2.5" fill="#7fe0d0"/><animateMotion dur="6.5s" repeatCount="indefinite" begin="-2.40s" path="M920,230 L1005.0,230 L1225.0,230" keyPoints="0;1;1" keyTimes="0;0.85;1" calcMode="linear"/></g>
+<path d="M920,130 C960,130 970,180 1005.0,180 L1225.0,180" fill="none" stroke="#7fe0d0" stroke-width="1" stroke-dasharray="2 6" opacity="0.3"/>
+<g class="m"><circle r="12" fill="url(#glowT)" opacity="0.5"/><rect x="-5.0" y="-5.0" width="10" height="10" rx="2.5" fill="#7fe0d0"/><animateMotion dur="7.0s" repeatCount="indefinite" begin="-4.40s" path="M920,130 C960,130 970,180 1005.0,180 L1225.0,180" keyPoints="0;1;1" keyTimes="0;0.85;1" calcMode="linear"/></g>
+<g class="s"><g transform="translate(965.0,130)"><circle r="12" fill="url(#glowT)" opacity="0.5"/><rect x="-5.0" y="-5.0" width="10" height="10" rx="2.5" fill="#7fe0d0"/></g></g>
+<path d="M840,270 C880,270 900,205 1003.0,205" fill="none" stroke="#ff7a4d" stroke-width="1" stroke-dasharray="2 6" opacity="0.35"/>
+<g class="m"><rect x="-6" y="-6" width="12" height="12" rx="2.5" fill="#ff7a4d"/><animateMotion dur="5s" repeatCount="indefinite" path="M840,270 C880,270 900,205 1003.0,205" keyPoints="0;1;1" keyTimes="0;0.55;1" calcMode="linear"/><animate attributeName="opacity" dur="5s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.8;0.9;1"/></g>
+<g class="m"><circle cx="1003.0" cy="205" r="8" fill="none" stroke="#ff7a4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" dur="5s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.55;0.6;0.85;1"/><animate attributeName="r" dur="5s" repeatCount="indefinite" values="6;6;8;22;6" keyTimes="0;0.55;0.6;0.85;1"/></circle><text x="989.0" y="189" text-anchor="end" class="tag" style="font-size:10px;fill:#ff9a6e;letter-spacing:1px" opacity="0">BLOCKED<animate attributeName="opacity" dur="5s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.55;0.6;0.85;0.95;1"/></text></g>
+<g class="s"><rect x="985.0" y="199" width="12" height="12" rx="2.5" fill="#ff7a4d"/><text x="989.0" y="189" text-anchor="end" class="tag" style="font-size:10px;fill:#ff9a6e;letter-spacing:1px">BLOCKED</text></g>
+</svg>

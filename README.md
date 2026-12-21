@@ -1,10 +1,28 @@
+<p align="center"><img src="assets/banner.svg" alt="awesome-robot-safety: Open tools for making robots provably or measurably safe. Actions from a plan graph flow into a shield of rules; safe ones pass and an unsafe one is blocked." width="100%"></p>
+
 # Awesome Robot Safety
 
-A curated list of open tools, benchmarks, guidance and papers for making robots and embodied agents provably or measurably safe.
+**A curated list of open tools, benchmarks, guidance and papers for making robots and embodied agents provably or measurably safe.**
+
+[![Links](https://github.com/darg-labs/awesome-robot-safety/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-robot-safety/actions/workflows/links.yml)
+
+[Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-robot-safety/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
+
+**Part of the Darg Labs physical-AI corpus.** The other six lists: [Robot foundation models](https://github.com/darg-labs/awesome-robot-foundation-models) · [Robot learning environments](https://github.com/darg-labs/awesome-robot-learning-environments) · [Spatial agent simulation](https://github.com/darg-labs/awesome-spatial-agent-simulation) · [Industrial AI](https://github.com/darg-labs/awesome-industrial-ai) · [Edge robot perception](https://github.com/darg-labs/awesome-edge-robot-perception) · [Warehouse simulation](https://github.com/darg-labs/awesome-warehouse-simulation).
 
 A robot that learns, plans or takes instructions in natural language can do physical harm, so its behaviour needs checks that do not rely on the policy being right. **Safe reinforcement learning** trains policies under explicit cost constraints and measures how often they break them. **Control barrier functions** and **reachability analysis** compute sets of states a system must stay inside and filter commands that would leave them. **Neural-network verification** proves properties of learned controllers and perception models, and **runtime monitors** check temporal-logic specifications while the robot runs. **Symbolic and neurosymbolic planners** keep task plans inside a formal model of the world, including plans proposed by language models. Alongside these sit **guardrails and red-teaming benchmarks** for language-driven robots, **scenario-based testing** tools, **ROS 2 safety and security** packages, and openly readable **standards and guidance** for building an assurance case. This list collects open projects in each area.
 
 Entries are ordered alphabetically within each section. Entries marked "(maintained by the list authors)" are disclosed in [Disclosure](#disclosure).
+
+**Legend.** Notes in brackets at the end of an entry:
+
+| Note | Meaning |
+|---|---|
+| *(maintained by the list authors)* | A Darg Labs project or list; see [Disclosure](#disclosure). |
+| *(archived)* | The repository is read-only; it is kept as a reference work. |
+| *no licence file* | The repository has no licence file, so reuse rights are unclear; ask the authors. |
+| *requires ...* | The project needs proprietary software, such as MATLAB or a commercial solver, to run. |
+| *other licence named* | Part of the project is under a licence that is not OSI-approved, such as the Llama 2 Community Licence. |
 
 ## Contents
 
@@ -26,6 +44,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Safe reinforcement learning libraries
 
+*Algorithms that train policies under explicit cost constraints.*
+
 - [FSRL](https://github.com/liuzuxin/FSRL) - PyTorch library of online safe reinforcement-learning algorithms, such as PPO-Lagrangian, CVPO and SAC-Lagrangian, built on Tianshou.
 - [OmniSafe](https://github.com/PKU-Alignment/omnisafe) - PyTorch framework of on-policy, off-policy, model-based and offline safe reinforcement-learning algorithms with shared training and evaluation tooling.
 - [OSRL](https://github.com/liuzuxin/OSRL) - PyTorch implementations of offline safe reinforcement-learning algorithms, such as BCQ-Lagrangian, CPQ and the Constrained Decision Transformer, evaluated on DSRL.
@@ -34,6 +54,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [SafeVLA](https://github.com/PKU-Alignment/SafeVLA) - Constrained-learning method and code for aligning vision-language-action models with safety constraints during fine-tuning (parts under the Llama 2 Community Licence).
 
 ## Safe reinforcement learning benchmarks
+
+*Environments that report a safety cost alongside the reward, so that constraint violations can be counted.*
 
 - [AI Safety Gridworlds](https://github.com/google-deepmind/ai-safety-gridworlds) - Grid-world reinforcement-learning environments, each illustrating a safety property such as safe interruptibility, side effects or reward gaming (archived).
 - [DSRL](https://github.com/liuzuxin/DSRL) - Datasets and environment wrappers for offline safe reinforcement learning across Safety-Gymnasium, Bullet-Safety-Gym and MetaDrive tasks.
@@ -46,6 +68,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Control barrier functions and safety filters
 
+*Tools that define a safe set and minimally change commands that would leave it.*
+
 - [BarrierNet](https://github.com/Weixy21/BarrierNet) - Differentiable control-barrier-function layers that can be trained end to end inside neural-network controllers.
 - [CBF-CLF-Helper](https://github.com/HybridRobotics/CBF-CLF-Helper) - MATLAB interface for designing controllers with control barrier functions and control Lyapunov functions for control-affine systems (no licence file).
 - [CBFKit](https://github.com/bardhh/cbfkit) - JAX toolbox that wraps a CBF quadratic program around any nominal controller or learned policy, with robust and stochastic variants and MPPI planning.
@@ -56,6 +80,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [neural_clbf](https://github.com/MIT-REALM/neural_clbf) - Toolkit for learning controllers together with robust control Lyapunov and barrier functions.
 
 ## Reachability analysis
+
+*Tools that compute the states a system can reach, to show that it never enters an unsafe one.*
 
 - [ClosedLoopReachability.jl](https://github.com/JuliaReach/ClosedLoopReachability.jl) - Julia package for reachability analysis of closed-loop systems with neural-network controllers.
 - [CORA](https://github.com/TUMcps/CORA) - MATLAB toolbox for reachability analysis of continuous and hybrid systems, including neural-network controlled systems and conformance checking.
@@ -70,6 +96,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Neural-network verification
 
+*Verifiers that prove properties of trained networks, such as robustness or output bounds.*
+
 - [alpha-beta-CROWN](https://github.com/Verified-Intelligence/alpha-beta-CROWN) - GPU-accelerated neural-network verifier based on bound propagation and branch and bound.
 - [auto_LiRPA](https://github.com/Verified-Intelligence/auto_LiRPA) - PyTorch library that computes linear relaxation bounds for general computational graphs, used for verification and certified training.
 - [ERAN](https://github.com/eth-sri/eran) - Neural-network robustness analyser based on abstract interpretation, supporting fully connected, convolutional and recurrent networks.
@@ -82,8 +110,11 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Runtime monitoring and runtime assurance
 
+*Monitors and shields that check a running system against a specification and intervene when it is broken.*
+
 - [Copilot](https://github.com/Copilot-Language/copilot) - Stream-based runtime-verification language embedded in Haskell that generates constant-memory C monitors for hard real-time systems.
 - [DAIDALUS](https://github.com/nasa/daidalus) - NASA reference implementation of detect-and-avoid alerting logic for unmanned aircraft, with formal specifications in PVS.
+- [haud](https://github.com/darg-labs/haud) - Safety shield for any robot policy, including RL agents, language-model planners and VLAs, that checks each action against answer-set rules and blocks or replaces unsafe ones, as a Rust crate with Python bindings and a Gymnasium wrapper (maintained by the list authors).
 - [HPL RV for ROS](https://github.com/HAROS-framework/hpl-rv-ros) - Tools for generating and deploying runtime monitors for ROS applications from properties written in the HAROS property language.
 - [ICAROUS](https://github.com/nasa/icarous) - NASA software architecture for unmanned aircraft that combines mission software with formally verified modules for geofence conformance, detect and avoid, and recovery.
 - [MoonLight](https://github.com/MoonLightSuite/moonlight) - Java tool for monitoring temporal, spatial and spatio-temporal properties of cyber-physical systems written in signal temporal logic and its spatial extension.
@@ -95,6 +126,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [RTLola Interpreter](https://github.com/reactive-systems/RTLola-Interpreter) - Interpreter for the RTLola stream-based specification language for monitoring cyber-physical systems.
 
 ## Formal specification, model checking and synthesis
+
+*Languages and tools for writing requirements formally and checking or synthesising controllers against them.*
 
 - [BehaVerify](https://github.com/verivital/behaverify) - Tool that turns behaviour-tree specifications into nuXmv models for verification and generates Python and Haskell implementations.
 - [CoCoSim](https://github.com/NASA-SW-VnV/CoCoSim) - Framework for formal analysis, test generation and code generation from Simulink and Stateflow models.
@@ -109,6 +142,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Symbolic task and motion planning
 
+*Planners and validators that keep task plans inside a formal model of the world.*
+
 - [ASPRILO](https://github.com/potassco/asprilo) - Intralogistics benchmark suite for answer set programming, with an instance generator, solution checker and visualiser for multi-robot warehouse tasks.
 - [clingo](https://github.com/potassco/clingo) - Answer set programming system that grounds and solves logic programs, used for planning and scheduling with hard constraints.
 - [Fast Downward](https://github.com/aibasel/downward) - Domain-independent classical planning system for PDDL tasks with many search algorithms and heuristics.
@@ -116,10 +151,13 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [PDDLStream](https://github.com/caelan/pddlstream) - Planning framework that combines PDDL with sampling procedures for integrated task and motion planning.
 - [PlanSys2](https://github.com/PlanSys2/ros2_planning_system) - PDDL-based planning system for ROS 2 that plans with external solvers and executes plans as behaviour trees.
 - [ROSPlan](https://github.com/KCL-Planning/ROSPlan) - Framework for task planning and plan execution in ROS with PDDL planners.
+- [rus](https://github.com/darg-labs/rus) - Rust robotics runtime in which a language model plans, learned policies act, and an answer-set world model solved with clingo checks plans and shields every step against hard rules (maintained by the list authors).
 - [Unified Planning](https://github.com/aiplan4eu/unified-planning) - Python library for modelling planning problems once and solving them with many planning engines through a common interface.
 - [VAL](https://github.com/KCL-Planning/VAL) - Plan validator that checks PDDL plans, including temporal and numeric plans, against their domain and problem.
 
 ## Language to formal specifications
+
+*Code that turns natural-language instructions into temporal logic or PDDL that a planner or checker can use.*
 
 - [AutoTAMP](https://github.com/yongchao98/AutoTAMP) - Code that translates natural-language robot tasks into signal temporal logic with a language model and plans with an STL planner (requires the commercial Gurobi solver).
 - [Lang2LTL](https://github.com/h2r/Lang2LTL) - Modular system that grounds natural-language navigation commands into linear temporal logic using language models.
@@ -128,6 +166,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [PlanBench](https://github.com/karthikv792/LLMs-Planning) - Benchmark and analysis code for evaluating language models on planning tasks, with plans checked by a validator.
 
 ## Guardrails and red-teaming for embodied agents
+
+*Benchmarks, attacks and guardrails for robots driven by language and vision-language models.*
 
 - [ASIMOV Benchmark](https://asimov-benchmark.github.io/) - Datasets for evaluating semantic safety of robot foundation models, including undesirable-situation and constitution-alignment questions.
 - [BadRobot](https://github.com/Rookie143/BadRobot) - Benchmark of malicious queries and jailbreak attacks for evaluating language-model controlled robots (no licence file).
@@ -141,6 +181,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Scenario-based testing and falsification
 
+*Tools that search for scenarios in which a system breaks its requirements.*
+
 - [Breach](https://github.com/decyphir/breach) - MATLAB toolbox for simulation-based design and falsification of cyber-physical systems against signal temporal logic requirements.
 - [PSY-TaLiRo](https://github.com/cpslab-asu/psy-taliro) - Python toolbox for search-based test generation and falsification of cyber-physical systems against temporal-logic requirements.
 - [RoboFuzz](https://github.com/sslab-gatech/RoboFuzz) - Fuzzing framework for ROS 2 and ROS 2 based robots that checks developer-defined correctness properties.
@@ -149,6 +191,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [VerifAI](https://github.com/BerkeleyLearnVerify/VerifAI) - Toolkit for falsification, fuzz testing and parameter synthesis of systems with machine-learning components, used with Scenic.
 
 ## ROS 2 safety and security
+
+*Packages and frameworks for safer and more secure ROS-based robots.*
 
 - [HAROS](https://github.com/git-afsantos/haros) - Framework for static analysis, model extraction and property checking of ROS 1 applications.
 - [Nav2 Collision Monitor](https://github.com/ros-navigation/navigation2/tree/main/nav2_collision_monitor) - Nav2 node that watches sensor data in configurable zones around a robot and slows or stops it before an imminent collision.
@@ -160,6 +204,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Standards and guidance
 
+*Openly readable methodologies and frameworks for building an assurance case.*
+
 - [AMLAS](https://www.york.ac.uk/assuring-autonomy/guidance/amlas/) - Methodology from the University of York for building a safety case for machine-learning components in autonomous systems.
 - [Goal Structuring Notation Community Standard](https://scsc.uk/gsn) - Freely available standard for the graphical notation commonly used to present safety and assurance cases.
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) - Voluntary framework from the US National Institute of Standards and Technology for managing risks of AI systems.
@@ -169,6 +215,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [SACE](https://www.york.ac.uk/assuring-autonomy/guidance/sace/) - Guidance from the University of York on safety assurance of autonomous systems operating in complex environments.
 
 ## Papers
+
+*Papers behind the main methods, tools and benchmarks on this list.*
 
 - [A Review of Safe Reinforcement Learning: Methods, Theory and Applications](https://arxiv.org/abs/2205.10330) - Survey of safe reinforcement-learning methods, theory, benchmarks and applications.
 - [Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Complete and Incomplete Neural Network Robustness Verification](https://arxiv.org/abs/2103.06624) - Paper describing the bound-propagation method behind alpha-beta-CROWN.
@@ -188,6 +236,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Related lists
 
+*Other curated lists that overlap with this one.*
+
 - [Awesome Embodied AI Safety (Rookie143)](https://github.com/Rookie143/Awesome-Embodied-AI-Safety) - Papers on the safety and security of embodied AI.
 - [Awesome Embodied AI Safety (x-zheng16)](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety) - Papers on risks, attacks and defences for embodied AI, organised by a survey taxonomy.
 - [Awesome LLM Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) - Papers and code using large language and multimodal models for robotics and reinforcement learning.
@@ -198,12 +248,16 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Disclosure
 
-Entries marked "(maintained by the list authors)" are maintained by Darg Labs, which also maintains this list. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [haud](https://github.com/darg-labs/haud), under Runtime monitoring and runtime assurance, [rus](https://github.com/darg-labs/rus), under Symbolic task and motion planning, and the sibling list Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
-Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first.
+Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first. To suggest an entry without a pull request, use the [New entry form](https://github.com/darg-labs/awesome-robot-safety/issues/new?template=new-entry.yml). Review and curation tasks that need no code are labelled [good first issue](https://github.com/darg-labs/awesome-robot-safety/issues?q=is%3Aopen+label%3A%22good+first+issue%22) and are on the [Darg Labs roadmap](https://github.com/orgs/darg-labs/projects/1). Questions and ideas are welcome in [Darg Labs Discussions](https://github.com/orgs/darg-labs/discussions), where the [track threads](https://github.com/orgs/darg-labs/discussions/9) group contributor paths by topic.
 
 ## License
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this list under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/). Linked projects keep their own licences.
+
+---
+
+<sub>A Darg Labs list · Scotland, UK · <a href="https://github.com/darg-labs">github.com/darg-labs</a> · part of the Darg Labs physical-AI corpus</sub>
