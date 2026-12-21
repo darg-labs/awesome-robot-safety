@@ -1,0 +1,128 @@
+section,name,url,owner_repo,stars,license_spdx,pushed_at,archived,description_from_github
+Safe reinforcement learning libraries,FSRL,https://github.com/liuzuxin/FSRL,liuzuxin/FSRL,268,MIT,2024-09-30T19:08:32Z,false,🚀 A fast safe reinforcement learning library in PyTorch
+Safe reinforcement learning libraries,OmniSafe,https://github.com/PKU-Alignment/omnisafe,PKU-Alignment/omnisafe,1174,Apache-2.0,2025-03-17T11:45:44Z,false,JMLR: OmniSafe is an infrastructural framework for accelerating SafeRL research.
+Safe reinforcement learning libraries,OSRL,https://github.com/liuzuxin/OSRL,liuzuxin/OSRL,257,Apache-2.0,2024-09-13T17:01:21Z,false,🤖 Elegant implementations of offline safe RL algorithms in PyTorch
+Safe reinforcement learning libraries,Safe Policy Optimization,https://github.com/PKU-Alignment/Safe-Policy-Optimization,PKU-Alignment/Safe-Policy-Optimization,431,Apache-2.0,2024-03-20T13:24:58Z,false,NeurIPS 2023: Safe Policy Optimization: A benchmark repository for safe reinforcement learning algorithms
+Safe reinforcement learning libraries,SafeOpt,https://github.com/befelix/SafeOpt,befelix/SafeOpt,154,MIT,2022-11-14T10:45:15Z,false,Safe Bayesian Optimization
+Safe reinforcement learning libraries,SafeVLA,https://github.com/PKU-Alignment/SafeVLA,PKU-Alignment/SafeVLA,171,NOASSERTION,2026-03-31T20:53:14Z,false,[NeurIPS 2025 Spotlight] Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning.
+Safe reinforcement learning benchmarks,AI Safety Gridworlds,https://github.com/google-deepmind/ai-safety-gridworlds,google-deepmind/ai-safety-gridworlds,639,Apache-2.0,2022-05-18T19:19:21Z,true,This is a suite of reinforcement learning environments illustrating various safety properties of intelligent agents.
+Safe reinforcement learning benchmarks,DSRL,https://github.com/liuzuxin/DSRL,liuzuxin/DSRL,144,Apache-2.0,2025-11-12T20:27:20Z,false,🔥 Datasets and env wrappers for offline safe reinforcement learning
+Safe reinforcement learning benchmarks,MetaDrive,https://github.com/metadriverse/metadrive,metadriverse/metadrive,1301,Apache-2.0,2026-12-19T08:14:58Z,false,MetaDrive: Lightweight driving simulator for everyone
+Safe reinforcement learning benchmarks,Safe Multi-Agent Isaac Gym,https://github.com/chauncygu/Safe-Multi-Agent-Isaac-Gym,chauncygu/Safe-Multi-Agent-Isaac-Gym,67,Apache-2.0,2025-01-10T04:27:02Z,false,Safe Multi-Agent Isaac Gym benchmark for safe multi-agent reinforcement learning research.
+Safe reinforcement learning benchmarks,Safe Multi-Agent MuJoCo,https://github.com/chauncygu/Safe-Multi-Agent-Mujoco,chauncygu/Safe-Multi-Agent-Mujoco,79,MIT,2024-06-13T16:56:02Z,false,Safe Multi-Agent MuJoCo benchmark for safe multi-agent reinforcement learning research.
+Safe reinforcement learning benchmarks,safe-control-gym,https://github.com/learnsyslab/safe-control-gym,learnsyslab/safe-control-gym,944,MIT,2026-04-29T14:25:54Z,false,PyBullet CartPole and Quadrotor environments—with CasADi symbolic a priori dynamics—for learning-based control and RL
+Safe reinforcement learning benchmarks,Safety Gym,https://github.com/openai/safety-gym,openai/safety-gym,601,MIT,2023-04-02T11:31:24Z,true,Tools for accelerating safe exploration research.
+Safe reinforcement learning benchmarks,Safety-Gymnasium,https://github.com/PKU-Alignment/safety-gymnasium,PKU-Alignment/safety-gymnasium,604,Apache-2.0,2026-07-21T04:04:21Z,false,NeurIPS 2023: Safety-Gymnasium: A Unified Safe Reinforcement Learning Benchmark
+Control barrier functions and safety filters,BarrierNet,https://github.com/Weixy21/BarrierNet,Weixy21/BarrierNet,121,MIT,2024-11-21T20:16:42Z,false,Safe robot learning
+Control barrier functions and safety filters,CBF-CLF-Helper,https://github.com/HybridRobotics/CBF-CLF-Helper,HybridRobotics/CBF-CLF-Helper,387,,2024-06-30T23:09:51Z,false,Matlab Interface for Control Barrier Function (CBF) and Control Lyapunov Function (CLF) based control methods.
+Control barrier functions and safety filters,CBFKit,https://github.com/bardhh/cbfkit,bardhh/cbfkit,120,BSD-3-Clause,2026-10-15T03:22:06Z,false,"JAX toolbox for safe robotics control: Control Barrier Function (CBF) safety filters, MPPI planning, and a drop-in safe-RL layer."
+Control barrier functions and safety filters,cbfpy,https://github.com/StanfordASL/cbfpy,StanfordASL/cbfpy,233,MIT,2026-09-29T22:00:05Z,false,Control Barrier Functions in Python and JAX
+Control barrier functions and safety filters,FOSSIL,https://github.com/oxford-oxcav/fossil,oxford-oxcav/fossil,34,BSD-3-Clause,2024-12-22T14:37:39Z,false,
+Control barrier functions and safety filters,GCBF+,https://github.com/MIT-REALM/gcbfplus,MIT-REALM/gcbfplus,140,MIT,2025-06-03T18:39:09Z,false,"Jax Official Implementation of T-RO Paper: Songyuan Zhang*, Oswin So*, Kunal Garg, Chuchu Fan: ""GCBF+: A Neural Graph Control Barrier Function Framework for Distributed Safe Multi-Agent Control""."
+Control barrier functions and safety filters,Lyapunov-stable Neural Control,https://github.com/Verified-Intelligence/Lyapunov_Stable_NN_Controllers,Verified-Intelligence/Lyapunov_Stable_NN_Controllers,98,MIT,2024-07-15T02:05:51Z,false,Lyapunov-stable Neural Control for State and Output Feedback
+Control barrier functions and safety filters,neural_clbf,https://github.com/MIT-REALM/neural_clbf,MIT-REALM/neural_clbf,202,BSD-3-Clause,2024-07-10T18:38:35Z,false,Toolkit for learning controllers based on robust control Lyapunov barrier functions
+Reachability analysis,ClosedLoopReachability.jl,https://github.com/JuliaReach/ClosedLoopReachability.jl,JuliaReach/ClosedLoopReachability.jl,47,MIT,2026-12-19T12:03:37Z,false,Reachability analysis for closed-loop control systems in Julia
+Reachability analysis,CORA,https://github.com/TUMcps/CORA,TUMcps/CORA,169,GPL-3.0,2026-07-07T06:29:20Z,false,A Tool for Continuous Reachability Analysis
+Reachability analysis,DeepReach,https://github.com/smlbansal/deepreach,smlbansal/deepreach,106,,2026-05-13T17:42:30Z,false,
+Reachability analysis,dReal,https://github.com/dreal/dreal4,dreal/dreal4,195,Apache-2.0,2026-08-12T21:37:28Z,false,Automated Reasoning in Nonlinear Theories of Reals
+Reachability analysis,Flow*,https://github.com/chenxin415/flowstar,chenxin415/flowstar,31,GPL-3.0,2026-11-22T00:18:41Z,false,The latest source code of the tool Flow*
+Reachability analysis,hj_reachability,https://github.com/StanfordASL/hj_reachability,StanfordASL/hj_reachability,197,MIT,2024-11-08T00:05:54Z,false,Hamilton-Jacobi reachability analysis in JAX.
+Reachability analysis,KeYmaera X,https://github.com/LS-Lab/KeYmaeraX-release,LS-Lab/KeYmaeraX-release,109,GPL-2.0,2026-05-21T10:04:44Z,false,KeYmaera X: An aXiomatic Tactical Theorem Prover for Hybrid Systems (release)
+Reachability analysis,OptimizedDP,https://github.com/SFU-MARS/optimized_dp,SFU-MARS/optimized_dp,143,MIT,2026-11-16T01:26:07Z,false,Optimizing Dynamic Programming-Based Algorithms
+Reachability analysis,ReachabilityAnalysis.jl,https://github.com/JuliaReach/ReachabilityAnalysis.jl,JuliaReach/ReachabilityAnalysis.jl,221,MIT,2026-12-20T20:20:34Z,false,Computing reachable states of dynamical systems in Julia
+Reachability analysis,Verse,https://github.com/AutoVerse-ai/Verse-library,AutoVerse-ai/Verse-library,40,NCSA,2026-12-07T05:31:00Z,false,"Library for modeling, simulation, and verification of interacting autonomous agents"
+Neural-network verification,alpha-beta-CROWN,https://github.com/Verified-Intelligence/alpha-beta-CROWN,Verified-Intelligence/alpha-beta-CROWN,421,NOASSERTION,2026-12-09T15:32:15Z,false,"alpha-beta-CROWN: An Efficient, Scalable and GPU Accelerated Neural Network Verifier (winner of VNN-COMP 2021, 2022, 2023, 2024, 2025)"
+Neural-network verification,auto_LiRPA,https://github.com/Verified-Intelligence/auto_LiRPA,Verified-Intelligence/auto_LiRPA,358,NOASSERTION,2026-12-09T15:32:12Z,false,auto_LiRPA: An Automatic Linear Relaxation based Perturbation Analysis Library for Neural Networks and General Computational Graphs
+Neural-network verification,ERAN,https://github.com/eth-sri/eran,eth-sri/eran,349,Apache-2.0,2023-01-27T01:14:21Z,false,ETH Robustness Analyzer for Deep Neural Networks
+Neural-network verification,Marabou,https://github.com/NeuralNetworkVerification/Marabou,NeuralNetworkVerification/Marabou,350,NOASSERTION,2026-11-06T14:04:23Z,false,
+Neural-network verification,NeuralVerification.jl,https://github.com/sisl/NeuralVerification.jl,sisl/NeuralVerification.jl,234,MIT,2025-05-01T23:16:25Z,false,Methods to soundly verify deep neural networks
+Neural-network verification,nnenum,https://github.com/stanleybak/nnenum,stanleybak/nnenum,35,GPL-3.0,2026-01-08T21:11:50Z,false,Neural Network Enumeration Tool
+Neural-network verification,NNV,https://github.com/verivital/nnv,verivital/nnv,149,,2026-12-02T06:29:35Z,false,Neural Network Verification Software Tool   https://www.verivital.com   Documentation:
+Neural-network verification,Vehicle,https://github.com/vehicle-lang/vehicle,vehicle-lang/vehicle,139,NOASSERTION,2026-12-21T15:35:41Z,false,A toolkit for enforcing logical specifications on neural networks
+Neural-network verification,VNN-LIB,https://www.vnnlib.org/,,,,,,
+Runtime monitoring and runtime assurance,Copilot,https://github.com/Copilot-Language/copilot,Copilot-Language/copilot,844,,2026-11-28T01:58:24Z,false,A stream-based runtime-verification framework for generating hard real-time C code.
+Runtime monitoring and runtime assurance,DAIDALUS,https://github.com/nasa/daidalus,nasa/daidalus,91,,2025-09-30T17:37:06Z,false,open source release: LAR-19282-1 Detect and Avoid Alerting Logic for Unmanned Systems (DAIDALUS) with Dynamic Well-Clear Separation Volumes).
+Runtime monitoring and runtime assurance,HPL RV for ROS,https://github.com/HAROS-framework/hpl-rv-ros,HAROS-framework/hpl-rv-ros,3,MIT,2026-10-26T07:53:27Z,false,Tools to enable Runtime Verification in ROS using HPL properties
+Runtime monitoring and runtime assurance,ICAROUS,https://github.com/nasa/icarous,nasa/icarous,182,NOASSERTION,2026-09-28T19:26:23Z,false,ICAROUS  is a software architecture for the development of UAS applications
+Runtime monitoring and runtime assurance,MoonLight,https://github.com/MoonLightSuite/moonlight,MoonLightSuite/moonlight,22,Apache-2.0,2026-12-16T09:54:15Z,false,MoonLight: a light-weight framework for runtime monitoring.
+Runtime monitoring and runtime assurance,Ogma,https://github.com/nasa/ogma,nasa/ogma,596,Apache-2.0,2026-11-22T22:39:19Z,false,Generator of runtime monitors for flight and robotics applications.
+Runtime monitoring and runtime assurance,PolyCARP,https://github.com/nasa/PolyCARP,nasa/PolyCARP,40,,2026-12-13T22:55:41Z,false,
+Runtime monitoring and runtime assurance,R2U2,https://github.com/R2U2/r2u2,R2U2/r2u2,17,Apache-2.0,2026-12-21T12:33:43Z,false,The Realizable Responsive Unobtrusive Unit is an online runtime monitor framework.
+Runtime monitoring and runtime assurance,ROSMonitoring,https://github.com/autonomy-and-verification-uol/ROSMonitoring,autonomy-and-verification-uol/ROSMonitoring,46,MIT,2026-12-15T15:20:55Z,false,ROSMonitoring: a Runtime Verification Framework for ROS
+Runtime monitoring and runtime assurance,RTAMT,https://github.com/nickovic/rtamt,nickovic/rtamt,86,BSD-3-Clause,2026-09-19T22:32:58Z,false,Specification-based real-time monitoring library
+Runtime monitoring and runtime assurance,RTLola Interpreter,https://github.com/reactive-systems/RTLola-Interpreter,reactive-systems/RTLola-Interpreter,4,NOASSERTION,2026-12-03T15:51:25Z,false,
+"Formal specification, model checking and synthesis",BehaVerify,https://github.com/verivital/behaverify,verivital/behaverify,34,MIT,2026-10-23T21:46:42Z,false,BehaVerify: A Formal Verification Tool for Behavior Trees
+"Formal specification, model checking and synthesis",CoCoSim,https://github.com/NASA-SW-VnV/CoCoSim,NASA-SW-VnV/CoCoSim,63,NOASSERTION,2026-02-16T16:41:15Z,false,Automated Analysis Framework for Simulink/Stateflow models.
+"Formal specification, model checking and synthesis",FRET,https://github.com/NASA-SW-VnV/fret,NASA-SW-VnV/fret,525,NOASSERTION,2026-04-14T21:34:09Z,false,"A framework for the elicitation, specification, formalization and analysis of requirements."
+"Formal specification, model checking and synthesis",Kind 2,https://github.com/kind2-mc/kind2,kind2-mc/kind2,132,Apache-2.0,2026-12-19T22:52:08Z,false,Multi-engine SMT-based automatic model checker for safety properties of Lustre programs
+"Formal specification, model checking and synthesis",PRISM,https://github.com/prismmodelchecker/prism,prismmodelchecker/prism,209,GPL-2.0,2026-12-17T13:44:39Z,false,The main development version of the PRISM model checker.
+"Formal specification, model checking and synthesis",RoboTool,https://robostar.cs.york.ac.uk/robotool/,,,,,,
+"Formal specification, model checking and synthesis",Spot,https://spot.lre.epita.fr/,,,,,,
+"Formal specification, model checking and synthesis",stlpy,https://github.com/vincekurtz/stlpy,vincekurtz/stlpy,61,MIT,2025-06-13T15:01:43Z,false,A python library for control from Signal Temporal Logic (STL) specifications
+"Formal specification, model checking and synthesis",Storm,https://github.com/stormchecker/storm,stormchecker/storm,180,GPL-3.0,2026-12-21T14:08:24Z,false,A Modern Probabilistic Model Checker
+"Formal specification, model checking and synthesis",TuLiP,https://github.com/tulip-control/tulip-control,tulip-control/tulip-control,128,BSD-3-Clause,2026-11-08T07:09:01Z,false,Temporal Logic Planning toolbox
+Symbolic task and motion planning,ASPRILO,https://github.com/potassco/asprilo,potassco/asprilo,72,MIT,2026-10-21T09:37:05Z,false,"🤖 ASPRILO, an intra-logistics benchmark suite for answer set programming"
+Symbolic task and motion planning,clingo,https://github.com/potassco/clingo,potassco/clingo,877,MIT,2026-12-21T21:08:19Z,false,🦉 A grounder and solver for logic programs.
+Symbolic task and motion planning,Fast Downward,https://github.com/aibasel/downward,aibasel/downward,412,GPL-3.0,2026-12-21T09:35:22Z,false,The Fast Downward domain-independent classical planning system
+Symbolic task and motion planning,PDDLGym,https://github.com/tomsilver/pddlgym,tomsilver/pddlgym,278,MIT,2025-07-22T14:50:02Z,false,Convert a PDDL domain into an OpenAI Gym environment.
+Symbolic task and motion planning,PDDLStream,https://github.com/caelan/pddlstream,caelan/pddlstream,492,GPL-3.0,2023-10-04T17:37:03Z,false,PDDLStream: Integrating Symbolic Planners and Blackbox Samplers
+Symbolic task and motion planning,PlanSys2,https://github.com/PlanSys2/ros2_planning_system,PlanSys2/ros2_planning_system,494,Apache-2.0,2026-12-02T12:19:36Z,false,This repo contains a PDDL-based planning system for ROS2.
+Symbolic task and motion planning,ROSPlan,https://github.com/KCL-Planning/ROSPlan,KCL-Planning/ROSPlan,391,BSD-2-Clause,2024-02-07T18:58:22Z,false,The ROSPlan framework provides a generic method for task planning in a ROS system.
+Symbolic task and motion planning,Unified Planning,https://github.com/aiplan4eu/unified-planning,aiplan4eu/unified-planning,332,Apache-2.0,2026-12-21T15:09:08Z,false,The AIPlan4EU Unified Planning Library
+Symbolic task and motion planning,VAL,https://github.com/KCL-Planning/VAL,KCL-Planning/VAL,170,BSD-3-Clause,2021-10-18T13:42:14Z,false,The plan validation system.
+Language to formal specifications,AutoTAMP,https://github.com/yongchao98/AutoTAMP,yongchao98/AutoTAMP,76,MIT,2024-09-26T22:48:29Z,false,Enhancing LLM/VLM capability for robot task and motion planning with extra algorithm based tools.
+Language to formal specifications,Lang2LTL,https://github.com/h2r/Lang2LTL,h2r/Lang2LTL,53,MIT,2025-03-26T20:38:59Z,false,Code for paper Lang2LTL: Grounding Complex Natural Language Commands for Temporal Tasks in Unseen Environments
+Language to formal specifications,LLM+P,https://github.com/Cranial-XIX/llm-pddl,Cranial-XIX/llm-pddl,469,,2023-09-27T15:25:33Z,false,
+Language to formal specifications,NL2LTL,https://github.com/IBM-Labs/nl2ltl,IBM-Labs/nl2ltl,107,MIT,2025-09-17T23:21:54Z,false,Natural Language (NL) to Linear Temporal Logic (LTL)
+Language to formal specifications,PlanBench,https://github.com/karthikv792/LLMs-Planning,karthikv792/LLMs-Planning,479,MIT,2026-06-02T07:16:14Z,false,An extensible benchmark for evaluating large language models on planning
+Guardrails and red-teaming for embodied agents,ASIMOV Benchmark,https://asimov-benchmark.github.io/,,,,,,
+Guardrails and red-teaming for embodied agents,BadRobot,https://github.com/Rookie143/BadRobot,Rookie143/BadRobot,50,,2026-06-11T04:45:05Z,false,This is the official repository for the ICLR 2025 accepted paper Badrobot: Manipulating Embodied LLMs in the Physical World.
+Guardrails and red-teaming for embodied agents,EARBench,https://github.com/zihao-ai/EARBench,zihao-ai/EARBench,25,MIT,2024-11-28T08:06:59Z,false,Benchmarking Physical Risk Awareness of Foundation Model-based Embodied AI Agents
+Guardrails and red-teaming for embodied agents,garak,https://github.com/NVIDIA/garak,NVIDIA/garak,11782,Apache-2.0,2026-12-17T23:44:45Z,false,the LLM vulnerability scanner
+Guardrails and red-teaming for embodied agents,IS-Bench,https://github.com/AI45Lab/IS-Bench,AI45Lab/IS-Bench,62,,2025-11-24T12:00:51Z,false,[AAAI 2026] Data and Code for Paper IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks
+Guardrails and red-teaming for embodied agents,NeMo Guardrails,https://github.com/NVIDIA-NeMo/Guardrails,NVIDIA-NeMo/Guardrails,7742,NOASSERTION,2026-12-18T22:51:16Z,false,NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.
+Guardrails and red-teaming for embodied agents,RoboGuard,https://github.com/KumarRobotics/RoboGuard,KumarRobotics/RoboGuard,18,MIT,2025-10-01T00:11:49Z,false,Safety guardrails for LLM-enabled robots
+Guardrails and red-teaming for embodied agents,SafeAgentBench,https://github.com/shengyin1224/SafeAgentBench,shengyin1224/SafeAgentBench,80,,2025-02-25T15:07:23Z,false,"Codes for paper ""SafeAgentBench: A Benchmark for Safe Task Planning of \\ Embodied LLM Agents"""
+Guardrails and red-teaming for embodied agents,VLATest,https://github.com/ma-labo/VLATest,ma-labo/VLATest,15,MIT,2025-09-15T18:43:10Z,false,Code for FSE '25: VLATest
+Scenario-based testing and falsification,Breach,https://github.com/decyphir/breach,decyphir/breach,62,NOASSERTION,2024-05-28T10:26:38Z,false,
+Scenario-based testing and falsification,PSY-TaLiRo,https://github.com/cpslab-asu/psy-taliro,cpslab-asu/psy-taliro,25,BSD-3-Clause,2026-10-28T21:08:46Z,false,Search-based test generation toolbox written in Python
+Scenario-based testing and falsification,RoboFuzz,https://github.com/sslab-gatech/RoboFuzz,sslab-gatech/RoboFuzz,39,MIT,2026-05-21T01:10:52Z,false,Fuzzing framework for Robot Operating System (ROS) and ROS-based robotic systems
+Scenario-based testing and falsification,Scenario Runner,https://github.com/carla-simulator/scenario_runner,carla-simulator/scenario_runner,694,MIT,2026-12-14T17:15:12Z,false,Traffic scenario definition and execution engine
+Scenario-based testing and falsification,Scenic,https://github.com/Scenic-Foundation/Scenic,Scenic-Foundation/Scenic,395,BSD-3-Clause,2026-12-08T23:05:44Z,false,A compiler and scenario generator for the Scenic scenario description language.
+Scenario-based testing and falsification,VerifAI,https://github.com/BerkeleyLearnVerify/VerifAI,BerkeleyLearnVerify/VerifAI,225,BSD-3-Clause,2026-09-30T18:56:15Z,false,VerifAI is a software toolkit for the formal design and analysis of systems that include artificial intelligence (AI) and machine learning (ML) components.
+ROS 2 safety and security,HAROS,https://github.com/git-afsantos/haros,git-afsantos/haros,201,MIT,2024-12-12T14:25:52Z,false,H(igh) A(ssurance) ROS - Static analysis of ROS1 application code.
+ROS 2 safety and security,Nav2 Collision Monitor,https://github.com/ros-navigation/navigation2/tree/main/nav2_collision_monitor,ros-navigation/navigation2,5243,NOASSERTION,2026-12-18T16:27:45Z,false,ROS 2 Navigation Framework and System
+ROS 2 safety and security,Robot Security Framework,https://github.com/aliasrobotics/RSF,aliasrobotics/RSF,101,GPL-3.0,2026-07-14T12:54:42Z,false,"The Robot Security Framework (RSF), Robot Security Framework (RSF), a standardized methodology to perform security assessments in robotics."
+ROS 2 safety and security,Robot Vulnerability Database,https://github.com/aliasrobotics/RVD,aliasrobotics/RVD,247,GPL-3.0,2026-07-14T12:54:42Z,false,Robot Vulnerability Database. An archive of robot vulnerabilities and bugs.
+ROS 2 safety and security,safety_limiter,https://github.com/at-wat/neonavigation/tree/master/safety_limiter,at-wat/neonavigation,348,NOASSERTION,2026-11-30T07:42:35Z,false,A 2-D/3-DOF seamless global/local mobile robot motion planner package for ROS
+ROS 2 safety and security,software_watchdogs,https://github.com/ros-safety/software_watchdogs,ros-safety/software_watchdogs,89,Apache-2.0,2024-01-30T15:13:44Z,false,A library of (software) watchdogs based on DDS Quality of Service (QoS) policies and ROS 2 lifecycle nodes.
+ROS 2 safety and security,SROS2,https://github.com/ros2/sros2,ros2/sros2,122,Apache-2.0,2026-12-17T14:25:33Z,false,tools to generate and distribute keys for SROS 2
+Standards and guidance,AMLAS,https://www.york.ac.uk/assuring-autonomy/guidance/amlas/,,,,,,
+Standards and guidance,Goal Structuring Notation Community Standard,https://scsc.uk/gsn,,,,,,
+Standards and guidance,NIST AI Risk Management Framework,https://www.nist.gov/itl/ai-risk-management-framework,,,,,,
+Standards and guidance,OWASP Top 10 for LLM Applications,https://genai.owasp.org/llm-top-10/,,,,,,
+Standards and guidance,ROS 2 Robotic Systems Threat Model,https://design.ros2.org/articles/ros2_threat_model.html,,,,,,
+Standards and guidance,ROS 2 Security tutorials,https://docs.ros.org/en/rolling/Tutorials/Advanced/Security/Introducing-ros2-security.html,,,,,,
+Standards and guidance,SACE,https://www.york.ac.uk/assuring-autonomy/guidance/sace/,,,,,,
+Papers,"A Review of Safe Reinforcement Learning: Methods, Theory and Applications",https://arxiv.org/abs/2205.10330,,,,,,
+Papers,Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Complete and Incomplete Neural Network Robustness Verification,https://arxiv.org/abs/2103.06624,,,,,,
+Papers,Concrete Problems in AI Safety,https://arxiv.org/abs/1606.06565,,,,,,
+Papers,Constrained Policy Optimization,https://arxiv.org/abs/1705.10528,,,,,,
+Papers,Control Barrier Functions: Theory and Applications,https://arxiv.org/abs/1903.11199,,,,,,
+Papers,Formal Specification and Verification of Autonomous Robotic Systems: A Survey,https://arxiv.org/abs/1807.00048,,,,,,
+Papers,Generating Robot Constitutions & Benchmarks for Semantic Safety,https://arxiv.org/abs/2503.08663,,,,,,
+Papers,Hamilton-Jacobi Reachability: A Brief Overview and Recent Advances,https://arxiv.org/abs/1709.07523,,,,,,
+Papers,Integrated Task and Motion Planning,https://arxiv.org/abs/2010.01083,,,,,,
+Papers,Jailbreaking LLM-Controlled Robots,https://arxiv.org/abs/2410.13691,,,,,,
+Papers,LLM+P: Empowering Large Language Models with Optimal Planning Proficiency,https://arxiv.org/abs/2304.11477,,,,,,
+Papers,Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks,https://arxiv.org/abs/1702.01135,,,,,,
+Papers,Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning,https://arxiv.org/abs/2108.06266,,,,,,
+Papers,Safe Reinforcement Learning via Shielding,https://arxiv.org/abs/1708.08611,,,,,,
+Papers,Safety Guardrails for LLM-Enabled Robots,https://arxiv.org/abs/2503.07885,,,,,,
+Related lists,Awesome Embodied AI Safety (Rookie143),https://github.com/Rookie143/Awesome-Embodied-AI-Safety,Rookie143/Awesome-Embodied-AI-Safety,120,,2026-12-08T05:47:19Z,false,Focused on the safety and security of Embodied AI
+Related lists,Awesome Embodied AI Safety (x-zheng16),https://github.com/x-zheng16/Awesome-Embodied-AI-Safety,x-zheng16/Awesome-Embodied-AI-Safety,170,NOASSERTION,2026-12-21T16:17:16Z,false,"Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses | 500+ Papers | Perception, Cognition, Planning, Interaction, Agentic System"
+Related lists,Awesome LLM Robotics,https://github.com/GT-RIPL/Awesome-LLM-Robotics,GT-RIPL/Awesome-LLM-Robotics,4516,BSD-3-Clause,2026-10-29T04:41:10Z,false,"A comprehensive list of papers using large language/multi-modal models for Robotics/RL, including papers, codes, and related websites"
+Related lists,Awesome NN Formal Verification,https://github.com/giovanni-norbedo/awesome-nn-formal-verification,giovanni-norbedo/awesome-nn-formal-verification,5,NOASSERTION,2026-11-06T18:04:12Z,false,"A curated list of awesome tools, benchmarks, papers, and resources for the formal verification of neural networks."
+Related lists,Awesome VLA Attacks,https://github.com/jonastbrg/awesome-vla-attacks,jonastbrg/awesome-vla-attacks,11,MIT,2026-04-11T13:42:29Z,false,"A curated list of adversarial attacks, jailbreaks, and safety research for Vision-Language-Action models"
+Related lists,Awesome Warehouse Simulation,https://github.com/darg-labs/awesome-warehouse-simulation,darg-labs/awesome-warehouse-simulation,0,CC0-1.0,2026-12-21T21:07:40Z,false,"Curated list of open source warehouse and fulfilment simulators, RL environments, multi-robot path finding, fleet control, routing solvers, benchmarks and papers."
+Related lists,Safe Reinforcement Learning Baselines,https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines,chauncygu/Safe-Reinforcement-Learning-Baselines,816,,2026-03-13T15:46:53Z,false,The repository is for safe reinforcement learning baselines.
