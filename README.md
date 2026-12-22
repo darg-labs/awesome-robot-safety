@@ -4,7 +4,7 @@
 
 **A curated list of open tools, benchmarks, guidance and papers for making robots and embodied agents provably or measurably safe.**
 
-[![Links](https://github.com/darg-labs/awesome-robot-safety/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-robot-safety/actions/workflows/links.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/darg-labs/awesome-robot-safety/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-robot-safety/actions/workflows/links.yml)
 
 [Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-robot-safety/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
 
