@@ -114,6 +114,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [Copilot](https://github.com/Copilot-Language/copilot) - Stream-based runtime-verification language embedded in Haskell that generates constant-memory C monitors for hard real-time systems.
 - [DAIDALUS](https://github.com/nasa/daidalus) - NASA reference implementation of detect-and-avoid alerting logic for unmanned aircraft, with formal specifications in PVS.
+- [graith](https://github.com/darg-labs/graith) - Bundle format and command-line tool for robot skills that ships a policy with its haud shield rules and its evaluation receipts, refuses to run a bundle without the shield when the bundle requires it, and re-runs the receipted rule-violation evaluations (maintained by the list authors).
 - [haud](https://github.com/darg-labs/haud) - Safety shield for any robot policy, including RL agents, language-model planners and VLAs, that checks each action against answer-set rules and blocks or replaces unsafe ones, as a Rust crate with Python bindings and a Gymnasium wrapper (maintained by the list authors).
 - [HPL RV for ROS](https://github.com/HAROS-framework/hpl-rv-ros) - Tools for generating and deploying runtime monitors for ROS applications from properties written in the HAROS property language.
 - [ICAROUS](https://github.com/nasa/icarous) - NASA software architecture for unmanned aircraft that combines mission software with formally verified modules for geofence conformance, detect and avoid, and recovery.
@@ -248,7 +249,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Disclosure
 
-Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [haud](https://github.com/darg-labs/haud), under Runtime monitoring and runtime assurance, [rus](https://github.com/darg-labs/rus), under Symbolic task and motion planning, and the sibling list Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [graith](https://github.com/darg-labs/graith) and [haud](https://github.com/darg-labs/haud), under Runtime monitoring and runtime assurance, [rus](https://github.com/darg-labs/rus), under Symbolic task and motion planning, and the sibling list Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
